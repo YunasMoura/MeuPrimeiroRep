@@ -28,3 +28,5 @@
     Depois, utilizamos o comando "git commit -m (e um comentario do que fizemos, que no caso foi "Adicionei meu nome")"
 ## 13° Passo
     Logo em seguida, escrevemos "git push -u origin main" para enviar as modificações que fizemos no codigo direto pra Main do projeto
+## 14° Passo
+    git pull (Puxa as alterações da nuvem para a maquina local)
